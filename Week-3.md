@@ -1,0 +1,2 @@
+Started research on paper 7, Dr. Sehra wants a spatio temporal project and recommends to use those kind of data sets like PeMS because that works towards the bigger goal
+spent some time trying to copy the results of paper 7 but failed to do so. versions didn't match and requirements.txt was incomplete
